@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 11: Vacations - OVI Multidimensional Inglés A1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Doulos+SIL&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .ipa-text { font-family: 'Doulos SIL', monospace; font-size: 1.1em; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .neon-border { box-shadow: 0 0 15px rgba(99, 102, 241, 0.15); }
+        .wave-animation { display: inline-flex; align-items: center; gap: 3px; }
+        .wave-bar { width: 3px; height: 12px; background-color: currentColor; border-radius: 3px; }
+        .playing .wave-bar { animation: bounce 0.8s ease-in-out infinite alternate; }
+        .playing .wave-bar:nth-child(2) { animation-delay: 0.2s; }
+        .playing .wave-bar:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes bounce { 0% { height: 4px; } 100% { height: 20px; } }
+        .custom-scrollbar::-webkit-scrollbar { height: 8px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #1e293b; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 4px; }
+        .tab-content { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .sit-q-btn.disabled { opacity: 0.6; cursor: not-allowed; }
+        .badge-t { background: #881337; color: #fda4af; border-color: #e11d48; }
+        .badge-d { background: #064e3b; color: #6ee7b7; border-color: #10b981; }
+        .badge-id { background: #1e3a5f; color: #93c5fd; border-color: #3b82f6; }
+        .badge-other { background: #1e293b; color: #94a3b8; border-color: #475569; }
+        .volume-slider { accent-color: #4f46e5; }
+        .volume-slider::-webkit-slider-thumb { background: #4f46e5; }
+        .volume-slider::-moz-range-thumb { background: #4f46e5; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <header class="relative bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 text-white overflow-hidden border-b border-indigo-500/20">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.15),transparent_45%)]"></div>
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 py-12 relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="inline-flex items-center gap-3 bg-indigo-900/50 border border-indigo-500/40 rounded-full px-4 py-2 mb-4 shadow-sm mx-auto md:mx-0 backdrop-blur-sm">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Escudo_UNAD.svg/1200px-Escudo_UNAD.svg.png" alt="UNAD Logo" class="h-6 object-contain" onerror="this.style.display='none'">
+                    <span class="text-indigo-200 text-xs sm:text-sm font-bold tracking-widest uppercase">OVI Multidimensional Inglés A1</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-3">
+                    Módulo 11: Vacations
+                </h1>
+                <p class="text-indigo-200 text-lg max-w-2xl font-light">
+                    Pasado simple de verbos regulares, expresiones de tiempo y la pronunciación de la terminación -ed (/t/, /d/, /ɪd/).
+                </p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-end bg-slate-900/60 p-5 rounded-2xl border border-indigo-500/30 backdrop-blur-md">
+                <div class="text-sm font-semibold text-indigo-400 tracking-wider uppercase mb-1 text-center md:text-right">Universidad Nacional Abierta y a Distancia</div>
+                <div class="text-xs text-slate-400 mb-3 text-center md:text-right font-medium">Plan Integral de Cobertura con Enfoque Territorial</div>
+                <div class="flex gap-4 text-xs text-slate-300">
+                    <span><strong class="text-white">ID:</strong> 900001_M11</span>
+                    <span class="w-1 h-1 rounded-full bg-slate-500 self-center"></span>
+                    <span><strong class="text-white">Versión:</strong> v3_UNAD_2026</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PANEL DE VOZ AVANZADO -->
+    <section class="bg-slate-800 border-b border-slate-700 py-4 px-6 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-600/20 border border-indigo-500/40 flex items-center justify-center">
+                    <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 animate-pulse"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-slate-200">Panel de Voz Avanzado (Gemini Live)</h3>
+                    <p class="text-xs text-slate-400">Alterna entre voces nativas, ajusta velocidad y volumen.</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+                <!-- Selector de Voz -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto justify-between">
+                    <span class="text-slate-400"><i class="fa-solid fa-headset mr-2"></i>Tutor:</span>
+                    <select id="voiceSelector" class="bg-transparent text-indigo-300 focus:outline-none font-bold cursor-pointer">
+                        <option value="Aoede" class="bg-slate-900">Aoede (Cálida / Mujer)</option>
+                        <option value="Kore" class="bg-slate-900" selected>Kore (Profesional / Mujer)</option>
+                        <option value="Zephyr" class="bg-slate-900">Zephyr (Joven / Hombre)</option>
+                        <option value="Puck" class="bg-slate-900">Puck (Adolescente / Alegre)</option>
+                        <option value="Charon" class="bg-slate-900">Charon (Profundo / Hombre)</option>
+                    </select>
+                </div>
+
+                <!-- Control de Velocidad -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto justify-between">
+                    <span class="text-slate-400"><i class="fa-solid fa-gauge mr-2"></i>Velocidad:</span>
+                    <select id="voiceSpeed" class="bg-transparent text-indigo-300 focus:outline-none font-bold cursor-pointer">
+                        <option value="0.75" class="bg-slate-900">0.75x (Fonoaudiología)</option>
+                        <option value="0.9" class="bg-slate-900" selected>0.9x (Educativo)</option>
+                        <option value="1.0" class="bg-slate-900">1.0x (Nativo)</option>
+                    </select>
+                </div>
+
+                <!-- Control de Volumen -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto">
+                    <i class="fa-solid fa-volume-high text-slate-400"></i>
+                    <input type="range" id="volumeSlider" class="volume-slider w-24 bg-transparent cursor-pointer" min="0.5" max="2.0" step="0.1" value="1.5">
+                    <span id="volumeDisplay" class="text-indigo-300 font-bold w-8 text-center">1.5x</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-4 gap-8">
+        
+        <aside class="lg:col-span-1 space-y-4">
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-xl sticky top-28">
+                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Navegación del OVI</h3>
+                <nav class="space-y-2" id="oviNav">
+                    <button onclick="switchTab('pedagogia')" class="nav-btn active w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all bg-indigo-600 text-white" data-target="pedagogia">
+                        <span><i class="fa-solid fa-bullseye mr-3"></i>1. Pedagogía</span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                    <button onclick="switchTab('teoria')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="teoria">
+                        <span><i class="fa-solid fa-book-open mr-3 text-sky-400"></i>2. Marco Teórico</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('situaciones')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="situaciones">
+                        <span><i class="fa-solid fa-comments-dialog mr-3 text-emerald-400"></i>3. Situaciones Reales</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('fonetica')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="fonetica">
+                        <span><i class="fa-solid fa-ear-listening mr-3 text-amber-400"></i>4. Fonética</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('sandbox')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="sandbox">
+                        <span><i class="fa-solid fa-microphone-lines mr-3 text-purple-400"></i>5. Sandbox</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('evaluacion')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="evaluacion">
+                        <span><i class="fa-solid fa-graduation-cap mr-3 text-rose-400"></i>6. Práctica & Eval</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                </nav>
+            </div>
+        </aside>
+
+        <div class="lg:col-span-3 space-y-8">
+            
+            <!-- SECCIÓN 1: PEDAGOGÍA -->
+            <section id="tab-pedagogia" class="tab-content space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-6 text-indigo-400 border-b border-slate-700 pb-4">
+                        <i class="fa-solid fa-circle-info mr-3 text-indigo-400"></i>Estructura Pedagógica
+                    </h2>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-slate-900/50 p-6 rounded-xl border border-indigo-500/10">
+                            <h3 class="text-xl font-bold text-slate-200 mb-3 flex items-center gap-2">
+                                <span class="text-2xl">🎯</span> Objetivo General
+                            </h3>
+                            <p class="text-slate-300 leading-relaxed text-justify mt-3">
+                                Desarrollar la competencia comunicativa para <strong>hablar sobre experiencias pasadas</strong> usando el pasado simple de verbos regulares. El estudiante aprenderá a conjugar verbos regulares en pasado, a usar expresiones de tiempo (yesterday, last week, ago) y a pronunciar correctamente la terminación -ed según la regla fonética (/t/, /d/, /ɪd/).
+                            </p>
+                        </div>
+                        
+                        <div class="bg-slate-900/50 p-6 rounded-xl border border-indigo-500/10">
+                            <h3 class="text-xl font-bold text-slate-200 mb-3 flex items-center gap-2">
+                                <span class="text-2xl">🧰</span> The Grammar Toolbox
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="bg-slate-800 p-3 rounded border border-slate-700">
+                                    <h4 class="text-emerald-400 font-bold text-sm">Pasado Simple (Regulares)</h4>
+                                    <p class="text-xs text-slate-300 mt-1">Verbo + -ed</p>
+                                    <p class="text-xs text-emerald-300 font-mono mt-1"><strong>Walk → Walked</strong></p>
+                                    <p class="text-xs text-emerald-300 font-mono mt-1"><strong>Visit → Visited</strong></p>
+                                </div>
+                                <div class="bg-slate-800 p-3 rounded border border-slate-700">
+                                    <h4 class="text-amber-400 font-bold text-sm">Expresiones de Tiempo</h4>
+                                    <p class="text-xs text-slate-300 mt-1"><strong>Yesterday</strong> (ayer) <br> <strong>Last week/year</strong> (la semana pasada/el año pasado) <br> <strong>... ago</strong> (hace...)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 2: MARCO TEÓRICO -->
+            <section id="tab-teoria" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-6 text-sky-400 border-b border-slate-700 pb-4">
+                        <i class="fa-solid fa-book-open mr-3 text-sky-400"></i>Marco Teórico – Pasado Simple de Verbos Regulares
+                    </h2>
+                    
+                    <div class="bg-indigo-950/40 p-6 rounded-xl border border-indigo-500/20 mb-8">
+                        <p class="text-slate-300 text-lg leading-relaxed italic">
+                            "Imagina que estás en un hostel en Edimburgo. Viajeros de diferentes países cuentan sus experiencias del día: <em>'I walked to the castle. I visited the prison. I played chess.'</em> El pasado simple te permite compartir tus aventuras y conectar con otros viajeros."
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-slate-900 p-6 rounded-xl border border-slate-700 shadow-inner">
+                            <h4 class="font-bold text-emerald-400 mb-4"><i class="fa-solid fa-clock-rotate-left mr-2"></i>Reglas de Formación</h4>
+                            <ul class="space-y-4 text-sm text-slate-300">
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-indigo-400"><i class="fa-solid fa-1"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Verbos regulares</strong>
+                                        <span class="text-xs text-slate-400">Añade -ed al verbo base.<br><span class="text-indigo-300 font-mono">"Walk → walked"</span></span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-emerald-400"><i class="fa-solid fa-2"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Terminan en "e"</strong>
+                                        <span class="text-xs text-slate-400">Solo añade -d.<br><span class="text-emerald-300 font-mono">"Like → liked"</span></span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-amber-400"><i class="fa-solid fa-3"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Terminan en consonante + y</strong>
+                                        <span class="text-xs text-slate-400">Cambia "y" por "i" y añade -ed.<br><span class="text-amber-300 font-mono">"Study → studied"</span></span>
+                                    </div>
+                                </li>
+                            </ul>
+                            <button onclick="playCustomAudio('I walked to the castle. I visited the prison. I played chess.')" class="mt-6 w-full text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white py-3 rounded-xl border border-slate-600 transition-colors flex justify-center items-center gap-2">
+                                <i class="fa-solid fa-volume-high text-amber-400"></i> Escuchar ejemplos
+                            </button>
+                        </div>
+                        
+                        <div class="bg-slate-900 p-6 rounded-xl border border-slate-700 shadow-inner flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-bold text-amber-400 mb-4"><i class="fa-solid fa-pen-to-square mr-2"></i>Actividad Reflexiva</h4>
+                                <p class="text-xs text-slate-400 mb-4">Escribe 5 oraciones en pasado sobre tu último viaje o fin de semana. Usa verbos regulares y expresiones de tiempo.</p>
+                                <textarea id="reflexiveText" class="w-full bg-slate-950 border border-slate-700 p-4 rounded-xl text-sm text-slate-200 focus:ring-2 focus:ring-sky-500 focus:border-transparent outline-none transition-all resize-none h-32" placeholder="Ej: I walked to the park. I visited my grandmother. I played video games."></textarea>
+                            </div>
+                            <div class="mt-4 text-xs text-slate-500 text-right flex justify-end gap-4">
+                                <span><i class="fa-regular fa-clock mr-1"></i> 5 min</span>
+                                <button onclick="playCustomAudio(document.getElementById('reflexiveText').value)" class="text-sky-400 hover:text-sky-300 transition-colors"><i class="fa-solid fa-play"></i> Escuchar mis oraciones</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 3: SITUACIONES (4 ESCENARIOS CON PREGUNTAS) -->
+            <section id="tab-situaciones" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-4 text-emerald-400">
+                        <i class="fa-solid fa-comments mr-3 text-emerald-400"></i>Situaciones Reales Multicontextuales
+                    </h2>
+                    <p class="text-slate-300 mb-6">
+                        Selecciona un escenario interactivo para escuchar y analizar diálogos donde se usa el pasado simple. ¡Cada situación incluye 3 preguntas de comprensión!
+                    </p>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+                        <button onclick="switchSituation('hostel')" id="btn-sit-hostel" class="sit-tab-btn active bg-indigo-600 text-white font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-bed"></i> Hostel
+                        </button>
+                        <button onclick="switchSituation('beach')" id="btn-sit-beach" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-umbrella-beach"></i> Playa
+                        </button>
+                        <button onclick="switchSituation('museum')" id="btn-sit-museum" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-landmark"></i> Museo
+                        </button>
+                        <button onclick="switchSituation('city')" id="btn-sit-city" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-city"></i> Ciudad
+                        </button>
+                    </div>
+
+                    <!-- SITUACIÓN 1: HOSTEL -->
+                    <div id="sit-hostel" class="situation-pane space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-indigo-400 bg-indigo-950 px-2.5 py-1 rounded-md border border-indigo-800">Edimburgo - Hostel</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Compartiendo Experiencias</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-indigo-300"><strong>🇦🇺 Sarah:</strong> "I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">walked</span> to the castle. I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">visited</span> the prison."</p>
+                                    <p class="text-emerald-400"><strong>🇯🇵 Kenji:</strong> "I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">stayed</span> here. I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">played</span> chess."</p>
+                                    <p class="text-indigo-300"><strong>🇧🇷 Ana:</strong> "I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">relaxed</span> in the garden and <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">listened</span> to music."</p>
+                                </div>
+                                <button onclick="playCustomAudio('I walked to the castle. I visited the prison. I stayed here. I played chess. I relaxed in the garden and listened to music.')" class="audio-control-btn w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                            <div class="lg:col-span-2 bg-slate-900 p-6 rounded-2xl border border-slate-700 text-center">
+                                <i class="fa-solid fa-bed text-6xl text-emerald-500 mb-3 block"></i>
+                                <h4 class="font-bold text-white text-md">Análisis</h4>
+                                <p class="text-xs text-slate-400 mt-2">Verbos regulares en pasado: <strong>walked</strong> (/t/), <strong>visited</strong> (/ɪd/), <strong>stayed</strong> (/d/), <strong>played</strong> (/d/).</p>
+                            </div>
+                        </div>
+                        <!-- Preguntas Hostel -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🛏️ Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué hizo Sarah?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('hs1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Played chess</button>
+                                        <button onclick="checkSitQuestion('hs1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Walked to the castle</button>
+                                        <button onclick="checkSitQuestion('hs1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Relaxed in the garden</button>
+                                    </div>
+                                    <div id="feedback-hs1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué verbo en pasado usó Kenji para "jugué"?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('hs2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Played</button>
+                                        <button onclick="checkSitQuestion('hs2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Played</button>
+                                        <button onclick="checkSitQuestion('hs2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Played</button>
+                                    </div>
+                                    <div id="feedback-hs2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué hizo Ana en el jardín?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('hs3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Played chess</button>
+                                        <button onclick="checkSitQuestion('hs3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Relaxed and listened to music</button>
+                                        <button onclick="checkSitQuestion('hs3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Walked</button>
+                                    </div>
+                                    <div id="feedback-hs3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 2: PLAYA -->
+                    <div id="sit-beach" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-teal-400 bg-teal-950 px-2.5 py-1 rounded-md border border-teal-800">Costa Caribe</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Un día en la playa</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-teal-300"><strong>Amigo:</strong> "What did you do yesterday?"</p>
+                                    <p class="text-slate-300"><strong>Tú:</strong> "I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">swam</span> in the sea. I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">walked</span> on the sand."</p>
+                                    <p class="text-teal-300"><strong>Amigo:</strong> "Did you <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">relax</span>?"</p>
+                                    <p class="text-slate-300"><strong>Tú:</strong> "Yes, I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">relaxed</span> under a palm tree."</p>
+                                </div>
+                                <button onclick="playCustomAudio('What did you do yesterday? I swam in the sea. I walked on the sand. Did you relax? Yes, I relaxed under a palm tree.')" class="audio-control-btn w-full sm:w-auto bg-teal-600 hover:bg-teal-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Playa -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🏖️ Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué hizo el hablante en el mar?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('bc1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Swam</button>
+                                        <button onclick="checkSitQuestion('bc1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Walked</button>
+                                        <button onclick="checkSitQuestion('bc1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Relaxed</button>
+                                    </div>
+                                    <div id="feedback-bc1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Dónde caminó?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('bc2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) On the street</button>
+                                        <button onclick="checkSitQuestion('bc2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) On the sand</button>
+                                        <button onclick="checkSitQuestion('bc2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) On the mountain</button>
+                                    </div>
+                                    <div id="feedback-bc2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Dónde se relajó?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('bc3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Under a palm tree</button>
+                                        <button onclick="checkSitQuestion('bc3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Under a tree</button>
+                                        <button onclick="checkSitQuestion('bc3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) At the hotel</button>
+                                    </div>
+                                    <div id="feedback-bc3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 3: MUSEO -->
+                    <div id="sit-museum" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-amber-400 bg-amber-950 px-2.5 py-1 rounded-md border border-amber-800">Museo de Arte</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Visita Cultural</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-amber-300"><strong>Guía:</strong> "How was the museum?"</p>
+                                    <p class="text-slate-300"><strong>Turista:</strong> "It was amazing! I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">watched</span> a documentary and I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">looked</span> at many paintings."</p>
+                                    <p class="text-amber-300"><strong>Guía:</strong> "Did you <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">visit</span> the special exhibition?"</p>
+                                    <p class="text-slate-300"><strong>Turista:</strong> "Yes, I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">visited</span> it and <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">loved</span> it!"</p>
+                                </div>
+                                <button onclick="playCustomAudio('How was the museum? It was amazing! I watched a documentary and I looked at many paintings. Did you visit the special exhibition? Yes, I visited it and loved it!')" class="audio-control-btn w-full sm:w-auto bg-amber-600 hover:bg-amber-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Museo -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🏛️ Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué vio el turista en el museo?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ms1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) A documentary and paintings</button>
+                                        <button onclick="checkSitQuestion('ms1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) A castle</button>
+                                        <button onclick="checkSitQuestion('ms1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) A prison</button>
+                                    </div>
+                                    <div id="feedback-ms1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué verbo en pasado se usó para "miró"?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ms2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Looked</button>
+                                        <button onclick="checkSitQuestion('ms2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Looked</button>
+                                        <button onclick="checkSitQuestion('ms2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Looked</button>
+                                    </div>
+                                    <div id="feedback-ms2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué hizo el turista con la exposición especial?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ms3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Watched it</button>
+                                        <button onclick="checkSitQuestion('ms3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Visited and loved it</button>
+                                        <button onclick="checkSitQuestion('ms3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Looked at it</button>
+                                    </div>
+                                    <div id="feedback-ms3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 4: CIUDAD -->
+                    <div id="sit-city" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-rose-400 bg-rose-950 px-2.5 py-1 rounded-md border border-rose-800">Recorrido Urbano</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Explorando la Ciudad</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-rose-300"><strong>Guía:</strong> "Did you <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">enjoy</span> the city tour?"</p>
+                                    <p class="text-slate-300"><strong>Turista:</strong> "Yes! I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">walked</span> through the old town. I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">visited</span> the cathedral."</p>
+                                    <p class="text-rose-300"><strong>Guía:</strong> "Did you <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">try</span> the local food?"</p>
+                                    <p class="text-slate-300"><strong>Turista:</strong> "Yes! I <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">tasted</span> the traditional dish and <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">loved</span> it."</p>
+                                </div>
+                                <button onclick="playCustomAudio('Did you enjoy the city tour? Yes! I walked through the old town. I visited the cathedral. Did you try the local food? Yes! I tasted the traditional dish and loved it.')" class="audio-control-btn w-full sm:w-auto bg-rose-600 hover:bg-rose-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Ciudad -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🏙️ Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué hizo el turista en la ciudad vieja?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ct1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Walked through it</button>
+                                        <button onclick="checkSitQuestion('ct1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Visited the museum</button>
+                                        <button onclick="checkSitQuestion('ct1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Relaxed there</button>
+                                    </div>
+                                    <div id="feedback-ct1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué comió el turista?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ct2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) The local food</button>
+                                        <button onclick="checkSitQuestion('ct2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) The traditional dish</button>
+                                        <button onclick="checkSitQuestion('ct2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) The fast food</button>
+                                    </div>
+                                    <div id="feedback-ct2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Cómo se sintió el turista con la comida?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('ct3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Liked it</button>
+                                        <button onclick="checkSitQuestion('ct3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Loved it</button>
+                                        <button onclick="checkSitQuestion('ct3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Hated it</button>
+                                    </div>
+                                    <div id="feedback-ct3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SECCIÓN 4: FONÉTICA (CON DIAGRAMA VISUAL) -->
+            <section id="tab-fonetica" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-amber-400 mb-2">
+                            <i class="fa-solid fa-waveform-lines mr-3 text-amber-400"></i>Laboratorio de Fonética: La Terminación -ed
+                        </h2>
+                        <p class="text-slate-300 text-sm">
+                            La terminación -ed tiene 3 pronunciaciones diferentes según la última letra del verbo. Aprende la regla para sonar natural.
+                        </p>
+                    </div>
+
+                    <!-- Diagrama visual -->
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-slate-900/60 p-5 rounded-xl border-t-4 border-rose-500">
+                            <h4 class="font-bold text-rose-400 text-lg flex items-center justify-between">
+                                1. /t/
+                                <button onclick="playCustomAudio('Walked, stopped, washed.')" class="bg-rose-900/50 hover:bg-rose-600 px-3 py-1 rounded text-xs text-white transition-colors">🔊 Escuchar</button>
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-2">Termina en sonido <strong>SORDO</strong> (p, k, f, s, sh, ch) → /t/</p>
+                            <div class="mt-3 flex items-center justify-center gap-4 text-3xl">
+                                <span class="bg-slate-800 px-3 py-2 rounded-lg border border-rose-500/30">👄</span>
+                                <span class="text-rose-400 text-sm font-mono">/t/</span>
+                            </div>
+                            <span class="block mt-3 bg-slate-800 px-2 py-1 rounded text-xs font-mono text-center border border-slate-700 text-rose-300">walked, stopped, washed</span>
+                        </div>
+                        <div class="bg-slate-900/60 p-5 rounded-xl border-t-4 border-emerald-500">
+                            <h4 class="font-bold text-emerald-400 text-lg flex items-center justify-between">
+                                2. /d/
+                                <button onclick="playCustomAudio('Played, cleaned, opened.')" class="bg-emerald-900/50 hover:bg-emerald-600 px-3 py-1 rounded text-xs text-white transition-colors">🔊 Escuchar</button>
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-2">Termina en sonido <strong>SONORO</strong> (b, g, v, z, m, n, l, r) o VOCAL → /d/</p>
+                            <div class="mt-3 flex items-center justify-center gap-4 text-3xl">
+                                <span class="bg-slate-800 px-3 py-2 rounded-lg border border-emerald-500/30">👄</span>
+                                <span class="text-emerald-400 text-sm font-mono">/d/</span>
+                            </div>
+                            <span class="block mt-3 bg-slate-800 px-2 py-1 rounded text-xs font-mono text-center border border-slate-700 text-emerald-300">played, cleaned, opened</span>
+                        </div>
+                        <div class="bg-slate-900/60 p-5 rounded-xl border-t-4 border-sky-500">
+                            <h4 class="font-bold text-sky-400 text-lg flex items-center justify-between">
+                                3. /ɪd/
+                                <button onclick="playCustomAudio('Visited, wanted, needed.')" class="bg-sky-900/50 hover:bg-sky-600 px-3 py-1 rounded text-xs text-white transition-colors">🔊 Escuchar</button>
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-2">Termina en <strong>T o D</strong> → /ɪd/ (añade una sílaba)</p>
+                            <div class="mt-3 flex items-center justify-center gap-4 text-3xl">
+                                <span class="bg-slate-800 px-3 py-2 rounded-lg border border-sky-500/30">👄</span>
+                                <span class="text-sky-400 text-sm font-mono">/ɪd/</span>
+                            </div>
+                            <span class="block mt-3 bg-slate-800 px-2 py-1 rounded text-xs font-mono text-center border border-slate-700 text-sky-300">visited, wanted, needed</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-amber-900/20 border border-amber-500/30 p-4 rounded-xl text-center">
+                        <p class="text-amber-300 font-bold">⚠️ Hack Físico Infalible</p>
+                        <p class="text-sm text-slate-300 mt-1">Si el verbo termina en sonido sordo (p, k, f, s, sh, ch) → /t/. Si termina en sonido sonoro (vocal, l, n, r, m, etc.) → /d/. Si termina en t o d → /ɪd/. ¡No añadas la "e" española!</p>
+                    </div>
+
+                    <!-- Vocabulary Table con badges -->
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold text-indigo-300 mb-4"><i class="fa-solid fa-table-list mr-2"></i>Matriz de Verbos en Pasado (30 Ejemplos)</h3>
+                        <div class="overflow-x-auto rounded-xl border border-slate-700 custom-scrollbar max-h-96">
+                            <table class="w-full text-left border-collapse bg-slate-900/50">
+                                <thead class="sticky top-0 z-10 shadow-md">
+                                    <tr class="bg-slate-800 text-slate-300 text-xs uppercase tracking-wider">
+                                        <th class="p-4 font-bold border-b border-slate-700">Pasado</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">Significado</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">IPA</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">Terminación</th>
+                                        <th class="p-4 font-bold border-b border-slate-700 text-center">Audio</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-slate-300 text-sm divide-y divide-slate-800" id="vocabTableBody">
+                                    <!-- Populated via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 5: SANDBOX -->
+            <section id="tab-sandbox" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-purple-400 mb-2">
+                            <i class="fa-solid fa-cubes-stacked mr-3 text-purple-400"></i>Sandbox de Voz Inteligente
+                        </h2>
+                        <p class="text-slate-300 text-sm">
+                            Escribe oraciones en pasado sobre tus vacaciones y escúchalas con la pronunciación correcta de -ed.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <textarea id="sandboxText" rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-5 text-slate-100 font-mono text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none transition-all resize-none" placeholder="Ej: I visited the museum. I walked to the castle. I played chess."></textarea>
+                        
+                        <div class="flex justify-end bg-slate-900 p-4 rounded-xl border border-slate-700">
+                            <button onclick="speakSandbox()" class="w-full sm:w-auto bg-purple-600 hover:bg-purple-500 text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md">
+                                <i class="fa-solid fa-paper-plane"></i> Procesar y Escuchar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Scramble -->
+                    <div class="mt-10 pt-8 border-t border-slate-700">
+                        <h3 class="text-xl font-bold text-indigo-300 mb-4"><i class="fa-solid fa-layer-group mr-2"></i>Desafío de Sintaxis (Scramble)</h3>
+                        <div class="bg-slate-900 rounded-xl p-6 border border-slate-700">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-bold text-emerald-400" id="scramble-level">Oración 1</span>
+                                <button onclick="nextScramble()" class="text-xs text-indigo-400 hover:text-indigo-300"><i class="fa-solid fa-rotate-right"></i> Cambiar</button>
+                            </div>
+                            <div id="scramble-answer-box" class="min-h-[60px] bg-slate-800 border-2 border-dashed border-slate-600 rounded-lg p-3 flex flex-wrap gap-2 mb-6 cursor-pointer hover:bg-slate-700/50 transition-colors" onclick="returnScrambleWord()"></div>
+                            <div id="scramble-word-bank" class="flex flex-wrap gap-2 justify-center mb-6"></div>
+                            <div class="flex items-center justify-between">
+                                <div id="scramble-feedback" class="text-sm font-bold"></div>
+                                <button id="scramble-listen-btn" onclick="playScrambleAudio()" class="hidden bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2 px-4 rounded-xl items-center gap-2 transition-all shadow-lg">
+                                    <i class="fa-solid fa-volume-high"></i> Escuchar Exito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 6: EVALUACIÓN -->
+            <section id="tab-evaluacion" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-rose-400 mb-2">
+                            <i class="fa-solid fa-trophy mr-3 text-rose-400"></i>Laboratorio de Práctica & Evaluación
+                        </h2>
+                    </div>
+
+                    <!-- Minijuego -ed -->
+                    <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-700">
+                        <div class="flex justify-between items-center mb-4 border-b border-slate-700 pb-3">
+                            <h3 class="text-lg font-bold text-amber-400"><i class="fa-solid fa-gamepad mr-2"></i>Clasificador: ¿/t/, /d/ o /ɪd/?</h3>
+                        </div>
+                        <div id="game-card" class="text-center py-6 space-y-4">
+                            <div id="game-word" class="text-3xl font-extrabold text-white font-mono tracking-wider">WALKED</div>
+                            <button onclick="playGameWord()" class="bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold px-4 py-2 rounded-xl text-xs inline-flex items-center gap-2 border border-slate-700 transition-all">
+                                <i class="fa-solid fa-play"></i> Escuchar Palabra
+                            </button>
+                            <div class="grid grid-cols-3 gap-2 max-w-sm mx-auto pt-4">
+                                <button onclick="checkPhoneme('/t/')" class="bg-slate-900 border border-slate-700 hover:border-rose-500 hover:bg-rose-600/20 text-slate-300 font-mono font-bold py-2 rounded-xl transition-all">/t/</button>
+                                <button onclick="checkPhoneme('/d/')" class="bg-slate-900 border border-slate-700 hover:border-emerald-500 hover:bg-emerald-600/20 text-slate-300 font-mono font-bold py-2 rounded-xl transition-all">/d/</button>
+                                <button onclick="checkPhoneme('/ɪd/')" class="bg-slate-900 border border-slate-700 hover:border-sky-500 hover:bg-sky-600/20 text-slate-300 font-mono font-bold py-2 rounded-xl transition-all">/ɪd/</button>
+                            </div>
+                            <div id="game-feedback" class="text-sm font-semibold h-6 text-slate-400 mt-2"></div>
+                        </div>
+                    </div>
+
+                    <!-- Drag and Drop -->
+                    <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-700 space-y-4">
+                        <h3 class="text-lg font-bold text-indigo-300"><i class="fa-solid fa-puzzle-piece mr-2"></i>Simulador de Formación</h3>
+                        <p class="text-xs text-slate-300">¿Cómo se forma el pasado de "visit"?</p>
+                        
+                        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                            <button onclick="checkDragOption('incorrect')" class="p-4 bg-slate-900 hover:bg-slate-850 rounded-xl border border-slate-700 text-left hover:border-rose-500/40 transition-all">
+                                <p class="font-mono text-rose-400 font-bold">Visited</p>
+                                <p class="text-xs text-slate-500 mt-1">Así se escribe, pero la pronunciación es /vɪzɪtɪd/</p>
+                            </button>
+                            <button onclick="checkDragOption('correct')" class="p-4 bg-slate-900 hover:bg-slate-850 rounded-xl border border-slate-700 text-left hover:border-emerald-500/40 transition-all">
+                                <p class="font-mono text-emerald-400 font-bold">Visited</p>
+                                <p class="text-xs text-slate-500 mt-1">Visit → termina en t → +ed = visited (pronunciado /ɪd/)</p>
+                            </button>
+                        </div>
+                        <div id="drag-feedback" class="text-sm font-semibold h-6 text-center mt-2"></div>
+                    </div>
+
+                    <!-- The Shine Challenge -->
+                    <div class="bg-gradient-to-br from-indigo-950 to-slate-900 rounded-2xl border border-indigo-500/20 p-6 md:p-8 shadow-xl">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-amber-300 mb-2">🌟 El Reto para Brillar (Shine)</h3>
+                                <p class="text-slate-300 text-sm max-w-2xl leading-relaxed">
+                                    Graba un video de 60 segundos contando tu peor (o mejor) viaje. Usa **5 verbos regulares en pasado** y pronuncia la -ed correctamente (distingue /t/, /d/, /ɪd/). <strong class="text-white">Regla de oro:</strong> No añadas la "e" española (walked → walkt, played → playd, visited → visitid).
+                                </p>
+                            </div>
+                            <button class="w-full md:w-auto bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-900 font-black px-6 py-3.5 rounded-xl text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-cloud-arrow-up"></i> Subir Video
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DESCARGA OFFLINE -->
+            <section class="mt-8">
+                <div class="bg-emerald-900/30 border border-emerald-500/30 rounded-2xl p-8 text-center shadow-lg relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.1),transparent_70%)]"></div>
+                    <div class="relative z-10 space-y-4">
+                        <h3 class="text-2xl font-bold text-emerald-400"><i class="fa-solid fa-download mr-2"></i>Descarga este OVI para uso Offline</h3>
+                        <p class="text-slate-300 max-w-2xl mx-auto">
+                            Guarda este archivo interactivo en tu dispositivo y ábrelo con tu navegador cuando quieras. <strong class="text-white">No necesitas conexión a internet para estudiar</strong> (las funciones de IA usarán el motor de voz nativo de tu PC o celular de respaldo).
+                        </p>
+                        <button onclick="downloadOfflineOVI()" id="btnDownloadOffline" class="mt-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-8 rounded-xl inline-flex items-center justify-center gap-3 transition-all shadow-lg hover:-translate-y-0.5">
+                            <i class="fa-solid fa-file-arrow-down text-xl"></i> Descargar OVI (Versión Portable)
+                        </button>
+                        <p class="text-xs text-slate-400 mt-4">Pesa menos de 100KB y contiene toda la estructura, juegos interactivos y estilos encapsulados.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NAVEGADOR DE MÓDULOS -->
+            <section class="mt-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-6 shadow-lg">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                        <button onclick="navigateModule('prev')" class="bg-slate-700 hover:bg-indigo-600 text-slate-200 font-bold py-2.5 px-6 rounded-xl text-sm transition-all flex items-center gap-2 shadow-md">
+                            <i class="fa-solid fa-arrow-left"></i> Anterior
+                        </button>
+                        
+                        <div class="flex items-center gap-3 bg-slate-900 px-4 py-2 rounded-xl border border-slate-700">
+                            <i class="fa-solid fa-arrow-right-arrow-left text-indigo-400"></i>
+                            <select id="moduleSelector" class="bg-transparent text-white font-semibold text-sm focus:outline-none cursor-pointer">
+                                <option value="M1">Módulo 1: Greetings</option>
+                                <option value="M2">Módulo 2: Family & Friends</option>
+                                <option value="M3">Módulo 3: Places</option>
+                                <option value="M4">Módulo 4: Commands</option>
+                                <option value="M5">Módulo 5: Continuous</option>
+                                <option value="M6">Módulo 6: Routines</option>
+                                <option value="M7">Módulo 7: Description</option>
+                                <option value="M8">Módulo 8: Past of Be</option>
+                                <option value="M9">Módulo 9: Comparatives</option>
+                                <option value="M10">Módulo 10: Food</option>
+                                <option value="M11" selected>Módulo 11: Vacations</option>
+                                <option value="M12">Módulo 12: Ordering</option>
+                            </select>
+                        </div>
+
+                        <button onclick="navigateModule('next')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 px-6 rounded-xl text-sm transition-all flex items-center gap-2 shadow-md">
+                            Siguiente <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="text-center text-xs text-slate-400 mt-4">
+                        <i class="fa-solid fa-info-circle"></i> Selecciona un módulo o usa los botones para navegar (simulación).
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+            <div class="space-y-4 max-w-2xl">
+                <h4 class="text-lg font-bold text-indigo-400 flex items-center gap-2"><i class="fa-solid fa-building-columns"></i> Créditos Institucionales</h4>
+                <div class="text-xs text-slate-400 leading-relaxed space-y-1.5">
+                    <p><strong class="text-slate-300 font-bold uppercase tracking-wider">UNAD:</strong> Universidad Nacional Abierta y a Distancia</p>
+                    <p>Vicerrectoría de Inclusión Social para el Desarrollo Regional y Proyección Comunitaria (VIDER)</p>
+                    <p>Plan Integral de Cobertura con Enfoque Territorial (PIC-ET)</p>
+                </div>
+            </div>
+            
+            <div class="space-y-4 text-left md:text-right border-t md:border-t-0 md:border-l border-slate-800 pt-6 md:pt-0 md:pl-8">
+                <h4 class="text-lg font-bold text-emerald-400 flex items-center md:justify-end gap-2"><i class="fa-solid fa-chalkboard-user"></i> Autoría y Diseño</h4>
+                <div class="text-xs text-slate-400 leading-relaxed space-y-1.5">
+                    <p><strong class="text-slate-300">Stiven Eduardo T. Bermúdez</strong> - Lic. en Lengua Castellana</p>
+                    <p class="inline-flex items-center gap-2 mt-1 md:justify-end w-full"><i class="fa-solid fa-location-dot text-rose-400"></i> UDR - ZONA SUR, Valle del Guamuez</p>
+                    <div class="mt-4 pt-4 border-t border-slate-800/50 flex flex-col items-start md:items-end">
+                        <span class="text-indigo-400 font-black tracking-widest uppercase text-sm">UNAD © 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Custom -->
+    <div id="customModal" class="fixed inset-0 bg-slate-950/80 z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 border border-indigo-500/30 rounded-2xl p-6 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <div class="w-12 h-12 rounded-full bg-indigo-600/20 text-indigo-400 flex items-center justify-center mx-auto text-xl">
+                <i id="modalIcon" class="fa-solid fa-circle-info"></i>
+            </div>
+            <h4 id="modalTitle" class="text-lg font-bold text-white">Mensaje</h4>
+            <p id="modalBody" class="text-sm text-slate-300 leading-relaxed">Mensaje dinámico.</p>
+            <button onclick="closeModal()" class="w-full bg-slate-850 hover:bg-slate-800 text-slate-200 font-bold py-2 px-4 rounded-xl border border-slate-700 text-sm transition-all">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        // ===== NAVEGACIÓN Y UI =====
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-indigo-600', 'text-white');
+                btn.classList.add('hover:bg-slate-700', 'text-slate-300');
+            });
+            document.getElementById('tab-' + tabId).classList.remove('hidden');
+            const activeBtn = document.querySelector(`[data-target="${tabId}"]`);
+            if(activeBtn) {
+                activeBtn.classList.add('active', 'bg-indigo-600', 'text-white');
+                activeBtn.classList.remove('hover:bg-slate-700', 'text-slate-300');
+            }
+        }
+
+        function switchSituation(sitId) {
+            document.querySelectorAll('.situation-pane').forEach(pane => pane.classList.add('hidden'));
+            document.querySelectorAll('.sit-tab-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-indigo-600', 'text-white');
+                btn.classList.add('bg-slate-900', 'text-slate-300', 'hover:bg-slate-700');
+            });
+            document.getElementById('sit-' + sitId).classList.remove('hidden');
+            const activeBtn = document.getElementById('btn-sit-' + sitId);
+            if(activeBtn) {
+                activeBtn.classList.add('active', 'bg-indigo-600', 'text-white');
+                activeBtn.classList.remove('bg-slate-900', 'text-slate-300', 'hover:bg-slate-700');
+            }
+        }
+
+        function showModal(title, body, iconClass = "fa-solid fa-circle-info") {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalBody').textContent = body;
+            document.getElementById('modalIcon').className = iconClass;
+            document.getElementById('customModal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('customModal').classList.add('hidden');
+        }
+
+        // ===== VOCABULARIO (PASADO REGULAR) =====
+        const vocabData = [
+            // /t/ - terminación sorda
+            { word: "Walked", meaning: "Caminó", ipa: "/wɔːkt/", sound: "/t/" },
+            { word: "Washed", meaning: "Lavó", ipa: "/wɒʃt/", sound: "/t/" },
+            { word: "Stopped", meaning: "Paró", ipa: "/stɒpt/", sound: "/t/" },
+            { word: "Cooked", meaning: "Cocinó", ipa: "/kʊkt/", sound: "/t/" },
+            { word: "Watched", meaning: "Miró", ipa: "/wɒtʃt/", sound: "/t/" },
+            { word: "Helped", meaning: "Ayudó", ipa: "/helpt/", sound: "/t/" },
+            { word: "Laughed", meaning: "Rió", ipa: "/lɑːft/", sound: "/t/" },
+            { word: "Worked", meaning: "Trabajó", ipa: "/wɜːkt/", sound: "/t/" },
+            { word: "Talked", meaning: "Habló", ipa: "/tɔːkt/", sound: "/t/" },
+            { word: "Asked", meaning: "Preguntó", ipa: "/ɑːskt/", sound: "/t/" },
+            // /d/ - terminación sonora
+            { word: "Played", meaning: "Jugó", ipa: "/pleɪd/", sound: "/d/" },
+            { word: "Cleaned", meaning: "Limpió", ipa: "/kliːnd/", sound: "/d/" },
+            { word: "Opened", meaning: "Abrió", ipa: "/ˈəʊpənd/", sound: "/d/" },
+            { word: "Closed", meaning: "Cerró", ipa: "/kləʊzd/", sound: "/d/" },
+            { word: "Lived", meaning: "Vivió", ipa: "/lɪvd/", sound: "/d/" },
+            { word: "Loved", meaning: "Amó", ipa: "/lʌvd/", sound: "/d/" },
+            { word: "Listened", meaning: "Escuchó", ipa: "/ˈlɪsənd/", sound: "/d/" },
+            { word: "Enjoyed", meaning: "Disfrutó", ipa: "/ɪnˈdʒɔɪd/", sound: "/d/" },
+            { word: "Traveled", meaning: "Viajó", ipa: "/ˈtrævəld/", sound: "/d/" },
+            { word: "Relaxed", meaning: "Se relajó", ipa: "/rɪˈlækst/", sound: "/t/" }, // relax termina en x -> /t/
+            // /ɪd/ - terminación t/d
+            { word: "Visited", meaning: "Visitó", ipa: "/ˈvɪzɪtɪd/", sound: "/ɪd/" },
+            { word: "Wanted", meaning: "Quiso", ipa: "/ˈwɒntɪd/", sound: "/ɪd/" },
+            { word: "Needed", meaning: "Necesitó", ipa: "/ˈniːdɪd/", sound: "/ɪd/" },
+            { word: "Started", meaning: "Comenzó", ipa: "/ˈstɑːtɪd/", sound: "/ɪd/" },
+            { word: "Ended", meaning: "Terminó", ipa: "/ˈendɪd/", sound: "/ɪd/" },
+            { word: "Decided", meaning: "Decidió", ipa: "/dɪˈsaɪdɪd/", sound: "/ɪd/" },
+            { word: "Included", meaning: "Incluyó", ipa: "/ɪnˈkluːdɪd/", sound: "/ɪd/" },
+            { word: "Invited", meaning: "Invitó", ipa: "/ɪnˈvaɪtɪd/", sound: "/ɪd/" },
+            { word: "Waited", meaning: "Esperó", ipa: "/ˈweɪtɪd/", sound: "/ɪd/" },
+            { word: "Tasted", meaning: "Probó", ipa: "/ˈteɪstɪd/", sound: "/ɪd/" }
+        ];
+
+        const tbody = document.getElementById('vocabTableBody');
+        vocabData.forEach(item => {
+            let badgeClass = '';
+            let badgeText = '';
+            if (item.sound === '/t/') {
+                badgeClass = 'badge-t';
+                badgeText = '/t/';
+            } else if (item.sound === '/d/') {
+                badgeClass = 'badge-d';
+                badgeText = '/d/';
+            } else if (item.sound === '/ɪd/') {
+                badgeClass = 'badge-id';
+                badgeText = '/ɪd/';
+            } else {
+                badgeClass = 'badge-other';
+                badgeText = 'Otro';
+            }
+            const tr = document.createElement('tr');
+            tr.className = "hover:bg-slate-800/60 transition-colors";
+            tr.innerHTML = `
+                <td class="p-4 font-mono font-bold">${item.word}</td>
+                <td class="p-4">${item.meaning}</td>
+                <td class="p-4 ipa-text text-slate-400">${item.ipa}</td>
+                <td class="p-4"><span class="${badgeClass} px-2.5 py-1 rounded text-xs border">${badgeText}</span></td>
+                <td class="p-4 text-center">
+                    <button onclick="playCustomAudio('${item.word}')" class="bg-slate-700/50 hover:bg-indigo-600 text-indigo-300 hover:text-white font-semibold px-3 py-1.5 rounded-xl text-xs transition-all">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                </td>
+            `;
+            tbody.appendChild(tr);
+        });
+
+        // ===== MINIJUEGO =====
+        let currentWordIndex = 0;
+        const gameWords = vocabData.filter(w => w.sound === '/t/' || w.sound === '/d/' || w.sound === '/ɪd/');
+        function nextGameWord() {
+            currentWordIndex = Math.floor(Math.random() * gameWords.length);
+            document.getElementById('game-word').textContent = gameWords[currentWordIndex].word.toUpperCase();
+            document.getElementById('game-feedback').textContent = "";
+        }
+        function playGameWord() { playCustomAudio(gameWords[currentWordIndex].word); }
+        function checkPhoneme(choice) {
+            const wordObj = gameWords[currentWordIndex];
+            if (wordObj.sound === choice) {
+                document.getElementById('game-feedback').className = "text-sm font-semibold text-emerald-400 mt-2";
+                document.getElementById('game-feedback').innerHTML = `<i class="fa-solid fa-circle-check"></i> ¡Excelente!`;
+                setTimeout(nextGameWord, 2000);
+            } else {
+                document.getElementById('game-feedback').className = "text-sm font-semibold text-rose-400 mt-2";
+                document.getElementById('game-feedback').innerHTML = `<i class="fa-solid fa-circle-xmark"></i> Incorrecto. Escucha la terminación.`;
+            }
+        }
+
+        // ===== DRAG & DROP =====
+        function checkDragOption(type) {
+            const feedback = document.getElementById('drag-feedback');
+            if (type === 'correct') {
+                feedback.className = "text-sm font-semibold text-emerald-400 mt-2 text-center";
+                feedback.innerHTML = `<i class="fa-solid fa-check-circle"></i> ¡Correcto! Visit → termina en t → se pronuncia /vɪzɪtɪd/.`;
+            } else {
+                feedback.className = "text-sm font-semibold text-rose-400 mt-2 text-center";
+                feedback.innerHTML = `<i class="fa-solid fa-xmark-circle"></i> Incorrecto. Recuerda la regla de -ed.`;
+            }
+        }
+
+        // ===== PREGUNTAS POR SITUACIÓN =====
+        function checkSitQuestion(qId, btnElement) {
+            const container = btnElement.closest('.grid');
+            const allBtns = container.querySelectorAll('.sit-q-btn');
+            const feedbackDiv = document.getElementById(`feedback-${qId}`);
+            
+            allBtns.forEach(b => {
+                b.disabled = true;
+                b.classList.add('disabled');
+                if(b.getAttribute('data-correct') === 'true') {
+                    b.classList.add('bg-emerald-900/40', 'border-emerald-500', 'text-emerald-300');
+                } else {
+                    b.classList.add('opacity-50');
+                }
+            });
+
+            feedbackDiv.classList.remove('hidden');
+            if(btnElement.getAttribute('data-correct') === 'true') {
+                feedbackDiv.className = "mt-2 text-sm font-bold text-emerald-400";
+                feedbackDiv.innerHTML = `<i class="fa-solid fa-check-circle"></i> ¡Correcto!`;
+            } else {
+                btnElement.classList.add('bg-rose-900/40', 'border-rose-500', 'text-rose-300', 'opacity-100');
+                feedbackDiv.className = "mt-2 text-sm font-bold text-rose-400";
+                feedbackDiv.innerHTML = `<i class="fa-solid fa-times-circle"></i> Incorrecto. La respuesta correcta está resaltada en verde.`;
+            }
+        }
+
+        // ===== SCRAMBLE =====
+        const scrambleData = [
+            { id: 1, text: "I walked to the castle yesterday.", words: ["I", "castle", "to", "walked", "the", "yesterday."] },
+            { id: 2, text: "She visited the museum last week.", words: ["museum", "the", "visited", "week.", "She", "last"] },
+            { id: 3, text: "We played chess and relaxed.", words: ["We", "played", "chess", "and", "relaxed."] }
+        ];
+        let currentScramble = 0;
+        let builtSentence = [];
+
+        function initScramble() {
+            const data = scrambleData[currentScramble];
+            document.getElementById('scramble-level').innerText = `Oración ${currentScramble + 1} de ${scrambleData.length}`;
+            const bank = document.getElementById('scramble-word-bank');
+            const box = document.getElementById('scramble-answer-box');
+            bank.innerHTML = ''; box.innerHTML = '';
+            box.classList.remove('border-emerald-500', 'bg-emerald-900/20', 'border-rose-500', 'bg-rose-900/20');
+            document.getElementById('scramble-feedback').innerText = '';
+            document.getElementById('scramble-listen-btn').classList.add('hidden');
+            builtSentence = [];
+
+            [...data.words].sort(() => Math.random() - 0.5).forEach((w) => {
+                const btn = document.createElement('button');
+                btn.className = "bg-slate-800 hover:bg-indigo-600 text-slate-200 border border-slate-600 px-3 py-1.5 rounded-lg text-sm font-mono transition-all shadow-sm";
+                btn.innerText = w;
+                btn.onclick = () => moveWordToAnswer(btn, w);
+                bank.appendChild(btn);
+            });
+        }
+        function moveWordToAnswer(btn, word) {
+            builtSentence.push(word); btn.remove();
+            const span = document.createElement('span');
+            span.className = "bg-indigo-600 text-white px-3 py-1.5 rounded-lg text-sm font-mono shadow-md pointer-events-none";
+            span.innerText = word;
+            document.getElementById('scramble-answer-box').appendChild(span);
+            checkScrambleStatus();
+        }
+        function returnScrambleWord() { if(builtSentence.length > 0) initScramble(); }
+        function checkScrambleStatus() {
+            const data = scrambleData[currentScramble];
+            if (builtSentence.length === data.words.length) {
+                if (builtSentence.join(" ") === data.text) {
+                    document.getElementById('scramble-feedback').innerHTML = `<span class="text-emerald-400"><i class="fa-solid fa-check"></i> ¡Excelente Sintaxis!</span>`;
+                    document.getElementById('scramble-answer-box').classList.add('border-emerald-500', 'bg-emerald-900/20');
+                    document.getElementById('scramble-listen-btn').classList.remove('hidden');
+                } else {
+                    document.getElementById('scramble-feedback').innerHTML = `<span class="text-rose-400"><i class="fa-solid fa-xmark"></i> Orden incorrecto. Haz clic en la caja para reiniciar.</span>`;
+                    document.getElementById('scramble-answer-box').classList.add('border-rose-500', 'bg-rose-900/20');
+                }
+            }
+        }
+        function playScrambleAudio() { playCustomAudio(scrambleData[currentScramble].text); }
+        function nextScramble() { currentScramble = (currentScramble + 1) % scrambleData.length; initScramble(); }
+
+        // ===== TTS CON VOLUMEN Y VOCES =====
+        const pcmToWav = (pcmData, sampleRate) => {
+            const buffer = new ArrayBuffer(44 + pcmData.length * 2);
+            const view = new DataView(buffer);
+            view.setUint32(0, 0x46464952, true); view.setUint32(4, 36 + pcmData.length * 2, true); view.setUint32(8, 0x45564157, true); view.setUint32(12, 0x20746d66, true); view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true); view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true); view.setUint32(36, 0x61746164, true); view.setUint32(40, pcmData.length * 2, true);
+            for (let i = 0; i < pcmData.length; i++) view.setInt16(44 + i * 2, pcmData[i], true);
+            return new Blob([buffer], { type: 'audio/wav' });
+        };
+        const base64ToArrayBuffer = (base64) => {
+            const str = window.atob(base64); const bytes = new Uint8Array(str.length);
+            for (let i = 0; i < str.length; i++) bytes[i] = str.charCodeAt(i);
+            return bytes.buffer;
+        };
+
+        async function fetchGeminiTTS(text, voice) {
+            const apiKey = "";
+            const payload = { contents: [{ parts: [{ text }] }], generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } } };
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+            try {
+                const res = await fetch(url, { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload)});
+                const data = await res.json();
+                const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+                if (b64) return URL.createObjectURL(pcmToWav(new Int16Array(base64ToArrayBuffer(b64)), 24000));
+            } catch(e) { console.warn("TTS Error, fallback triggered."); }
+            return null;
+        }
+
+        function playLocalSpeech(text) {
+            const synth = window.speechSynthesis;
+            if(!synth) return;
+            synth.cancel();
+            const u = new SpeechSynthesisUtterance(text); u.lang="en-US";
+            synth.speak(u);
+        }
+
+        function getVolume() {
+            const slider = document.getElementById('volumeSlider');
+            return parseFloat(slider.value);
+        }
+
+        document.getElementById('volumeSlider').addEventListener('input', function() {
+            document.getElementById('volumeDisplay').textContent = this.value + 'x';
+        });
+
+        async function playCustomAudio(text) {
+            const voice = document.getElementById('voiceSelector').value;
+            const rate = document.getElementById('voiceSpeed').value;
+            const volume = getVolume();
+            const buttons = document.querySelectorAll('.audio-control-btn');
+            buttons.forEach(b => b.classList.add('playing'));
+            try {
+                const url = await fetchGeminiTTS(text, voice);
+                if(url) {
+                    const audio = new Audio(url);
+                    audio.playbackRate = parseFloat(rate);
+                    audio.volume = Math.min(volume, 2.0);
+                    audio.play();
+                    audio.onended = () => buttons.forEach(b => b.classList.remove('playing'));
+                } else { throw new Error("Fallback"); }
+            } catch(e) {
+                playLocalSpeech(text);
+                setTimeout(() => buttons.forEach(b => b.classList.remove('playing')), 1500);
+            }
+        }
+
+        function speakSandbox() {
+            const text = document.getElementById('sandboxText').value;
+            if(!text.trim()) {
+                showModal("Lector Vacío", "Escribe una oración en pasado para procesarla.", "fa-solid fa-triangle-exclamation");
+                return;
+            }
+            playCustomAudio(text);
+        }
+
+        // ===== NAVEGACIÓN ENTRE MÓDULOS =====
+        function navigateModule(direction) {
+            const selector = document.getElementById('moduleSelector');
+            const currentIndex = selector.selectedIndex;
+            let newIndex;
+            if (direction === 'prev') {
+                newIndex = Math.max(0, currentIndex - 1);
+            } else {
+                newIndex = Math.min(selector.options.length - 1, currentIndex + 1);
+            }
+            if (newIndex !== currentIndex) {
+                selector.selectedIndex = newIndex;
+                const selectedOption = selector.options[newIndex];
+                showModal(
+                    "Navegando a " + selectedOption.text,
+                    "Simulación: has cambiado al " + selectedOption.text + ". En producción, este enlace te llevaría al OVI correspondiente.",
+                    "fa-solid fa-arrow-right"
+                );
+            } else {
+                showModal("Límite alcanzado", "Ya estás en el " + (direction === 'prev' ? 'primer' : 'último') + " módulo disponible.", "fa-solid fa-info-circle");
+            }
+        }
+
+        // ===== DESCARGA OFFLINE =====
+        function downloadOfflineOVI() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'OVI_Modulo_11_Vacations_Offline.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+
+            const btn = document.getElementById('btnDownloadOffline');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-check text-xl"></i> ¡OVI Descargado!';
+            btn.classList.replace('bg-emerald-600', 'bg-indigo-600');
+            btn.classList.replace('hover:bg-emerald-500', 'hover:bg-indigo-500');
+            setTimeout(() => {
+                btn.innerHTML = originalHTML;
+                btn.classList.replace('bg-indigo-600', 'bg-emerald-600');
+                btn.classList.replace('hover:bg-indigo-500', 'hover:bg-emerald-500');
+            }, 3000);
+        }
+
+        // ===== INICIALIZACIÓN =====
+        window.onload = function() {
+            nextGameWord();
+            initScramble();
+            switchTab('pedagogia');
+        };
+    </script>
+</body>
+</html>
